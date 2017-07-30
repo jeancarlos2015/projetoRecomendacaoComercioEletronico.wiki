@@ -43,9 +43,3 @@ Testes impressos.
 ## Arquitetura Do Sistema
 
 ![](https://3.bp.blogspot.com/-Blwici1Vpes/WUbXOLETn7I/AAAAAAAAAXU/vto8YHnyI1ohKFd0ZemwhW1pbwYDFbauQCLcBGAs/s1600/arquitetura%2B-%2Brecomendacao.png)
-
-## Diagrama de classe
-
-
-## Diagrama de casos de uso
-
